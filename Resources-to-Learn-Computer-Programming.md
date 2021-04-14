@@ -1,1 +1,2 @@
 * [Learn X in Y minutes](https://learnxinyminutes.com/): Very quick tutorials to get you started in 5 min! Links to resources for more in-dept learning included with each topic.
+* [Software Carpentry](https://software-carpentry.org/): Online courses to learn Unix, Python, Git and R.
