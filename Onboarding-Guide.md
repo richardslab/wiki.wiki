@@ -1,1 +1,1 @@
-https://slack-files.com/T6LTNB8P9-F017T9FE3MW-2671be7150
+[Oral presentation guidelines](https://slack-files.com/T6LTNB8P9-F017T9FE3MW-2671be7150): Simple guidelines for how to make a presentation when you are presenting anything from our lab
