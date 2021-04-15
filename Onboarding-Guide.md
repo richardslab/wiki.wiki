@@ -5,3 +5,5 @@
   * [MR is explained as a randomized clinical trial, but there are limitations to the analogy](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5552969/)
   * [MR basics explained in the context of cardiometabolic disease](https://www.nature.com/articles/nrcardio.2017.78)
   * [Guidelines for strengthening the reporting of Mendelian randomization studies](https://peerj.com/preprints/27857/)
+
+* [Manuscript Writing Guide](https://github.com/richardslab/wiki/blob/main/Richards%20Lab%20Manuscript%20Template.docx)
