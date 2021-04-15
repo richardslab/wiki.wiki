@@ -1,1 +1,7 @@
-[Oral presentation guidelines](https://slack-files.com/T6LTNB8P9-F017T9FE3MW-2671be7150): Simple guidelines for how to make a presentation when you are presenting anything from our lab
+* [Oral presentation guidelines](https://slack-files.com/T6LTNB8P9-F017T9FE3MW-2671be7150): Simple guidelines for how to make a presentation when you are presenting anything from our lab.
+
+* Papers to introduce Mendelian Randomisation:
+  * [MR basics from a great group in Bristol UK, Debbie Lawlor's group](https://pubmed.ncbi.nlm.nih.gov/17886233/)
+  * [MR is explained as a randomized clinical trial, but there are limitations to the analogy](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5552969/)
+  * [MR basics explained in the context of cardiometabolic disease](https://www.nature.com/articles/nrcardio.2017.78)
+  * [Guidelines for strengthening the reporting of Mendelian randomization studies](https://peerj.com/preprints/27857/)
