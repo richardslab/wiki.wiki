@@ -1,4 +1,4 @@
-* [Oral presentation guidelines](https://slack-files.com/T6LTNB8P9-F017T9FE3MW-2671be7150): Simple guidelines for how to make a presentation when you are presenting anything from our lab.
+* [Oral presentation guidelines](https://github.com/richardslab/wiki/wiki/Oral-Presentation-Guide): Simple guidelines for how to make a presentation when you are presenting anything from our lab.
 
 * Papers to introduce Mendelian Randomisation:
   * [MR basics from a great group in Bristol UK, Debbie Lawlor's group](https://pubmed.ncbi.nlm.nih.gov/17886233/)
