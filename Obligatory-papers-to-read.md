@@ -1,4 +1,3 @@
-# Obligatory papers to read
 1. Vitamin D and Risk of Multiple Sclerosis: A Mendelian Randomization Study. PMID 26305103
 2. 10 Years of GWAS Discovery: Biology, Function, and Translation. PMID 28686856
 3. Genome-wide polygenic scores for common diseases identify individuals with risk equivalent to monogenic mutations. DOI 10.1038/s41588-018-0183-z
