@@ -1,0 +1,1 @@
+TBD. A guide on using the tools presented in other pages on this wiki (Learn to Code & Learn Data Science) to adhere to RR principles. Example, how to use Conda and R to setup a reproducible research environment.
