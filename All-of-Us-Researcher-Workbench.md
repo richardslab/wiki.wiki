@@ -32,5 +32,24 @@ hl.init(default_reference = "GRCh38", tmp_dir=bucket+'/tmp', spark_conf={'spark.
 
 
 ## Notebooks
-- Jupytext is already installed, so you can convert a .Rmd file to a .ipynb file easily `jupytext --to notebook script.Rmd to create script.ipynb` in a terminal. Make sure to put the thusly-created 
+- Jupytext is already installed, so you can convert a .Rmd file to a .ipynb file easily `jupytext --to notebook script.Rmd to create script.ipynb` in a terminal. Make sure to put the thusly-created in the right place...
 
+you can stop a compute environment from within it using the API. The complex API call (from a terminal inside that environment) is:
+
+```
+curl -X 'GET' \
+	-H 'accept: application/json'  \
+	-H "Authorization: Bearer $(gcloud auth application-default print-access-token)" \
+	'https://notebooks.firecloud.org/api/google/v1/runtimes?includeDeleted=false' | \
+jq -r '"https://notebooks.firecloud.org/api/google/v1/runtimes/"+.[0].googleProject+"/"+.[0].runtimeName+"/stop"'| \
+xargs curl -X "POST" \
+	-H 'accept: application/json'   \
+	-H "Authorization: Bearer $(gcloud auth application-default print-access-token)"
+```
+available as a gist here: `https://gist.github.com/yfarjoun/a171b11549b45efb21d1e0345103b48f/raw/2e0bfe9e00d430b23340734c7575f31688d22d7e/stop_notebook_env.sh`
+
+so you can issue the command
+
+$ curl -L https://gist.github.com/yfarjoun/a171b11549b45efb21d1e0345103b48f/raw/2e0bfe9e00d430b23340734c7575f31688d22d7e/stop_notebook_env.sh | sh 
+
+and the environment will come to a screeching halt. This can be useful at the end of a long (and expensive) calculation and you are unsure when it will complete and do not want to babysit it all night. Make sure that all the data you need is saved before issuing this command.....
