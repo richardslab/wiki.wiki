@@ -49,3 +49,10 @@ so you can issue the command
 $ curl -L https://gist.github.com/yfarjoun/a171b11549b45efb21d1e0345103b48f/raw/stop_notebook_env.sh | sh 
 
 and the environment will come to a screeching halt. This can be useful at the end of a long (and expensive) calculation and you are unsure when it will complete and do not want to babysit it all night. Make sure that all the data you need is saved before issuing this command.....
+
+### Downloading data
+ make sure you understand the dissemination policy. You should censor AC and MAF (but it seems that beta, beta_se, p_value, and N_total are fine to publish as is)
+
+Even if you adhere to the policy, the download rate is limited to about 1Gb/hour (perhaps...) you can try to overcome this by using `rsync  --progress --bwlimit=135 <SOURCE> <DESTINATION>` since 135KBPS is about 0.5Gb/hour.
+
+if you go over this limit, your environment will be shutdown and locked for several minutes and you'll have to write an email explaining what you did.
