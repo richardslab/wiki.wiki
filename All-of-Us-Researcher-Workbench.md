@@ -21,6 +21,7 @@ Recommendations:
 bucket=os.getenv('WORKSPACE_BUCKET')
 hl.init(default_reference = "GRCh38", tmp_dir=bucket+'/tmp', spark_conf={'spark.driver.memory': '80g'})
 ```
+- read this thread: https://discuss.hail.is/t/questions-about-optimizing-hail-and-spark-configs-and-estimating-resources-and-runtimes/2957
 
 ## Moving data
 - You cannot copy into a bucket or a VM in AoU.
