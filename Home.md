@@ -4,4 +4,4 @@ Here you will find links to the following documentation. We welcome your contrib
 
 See "Pages" menu on the right for links to wiki pages.
 
-Please email Darin if you have any questions darin.adra@ladydavis.ca 
+Please email Darin if you have any questions kevin.liang@ladydavis.ca 
