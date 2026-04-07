@@ -4,4 +4,4 @@ Here you will find links to the following documentation. We welcome your contrib
 
 See "Pages" menu on the right for links to wiki pages.
 
-Please email Kevin if you have any questions Jesse.Islam@ladydavis.ca 
+Please email Jesse if you have any questions Jesse.Islam@ladydavis.ca 
